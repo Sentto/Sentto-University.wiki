@@ -27,3 +27,5 @@ Type 'help;' or '\h' for help. Type '\c' to clear the buffer.
 
 mysql>
 ```
+
+[Source](http://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ConnectToInstance.html)
