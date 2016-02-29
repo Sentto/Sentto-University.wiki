@@ -1,6 +1,6 @@
-## Welcome to the Sentto University wiki!
+# Welcome to the Sentto University wiki!
 
-### Tools
+## Tools
 
 1. [Connect to Amazon EC2 file directory using Filezilla and SFTP] (Connect to Amazon EC2 file directory using Filezilla and SFTP)
 
@@ -8,12 +8,13 @@
 
 
 
-### Linux
+## Linux
+1. [Create a user account using the command line](Create a user account using the command line)
 
 
 
-### MySQL
+## MySQL
 1. [Export and Import the database using the command line] (Export and Import the database using the command line)
 
 
-### [Certification] (https://aws.amazon.com/certification/?nc1=h_ls) (to be expert)
+## [Certification] (https://aws.amazon.com/certification/?nc1=h_ls) (to be expert)
