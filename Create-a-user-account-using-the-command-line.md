@@ -1,0 +1,1 @@
+This page will show you how to create a linux user account using terminal window.
