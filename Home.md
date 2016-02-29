@@ -13,7 +13,7 @@
 
 
 ### MySQL
-1. [Export/Import the database using the command line] (Export/Import the database using the command line)
+1. [Export and Import the database using the command line] (Export and Import the database using the command line)
 
 
 ### Certification (to be expert)
