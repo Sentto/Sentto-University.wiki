@@ -1,6 +1,19 @@
 ## Welcome to the Sentto University wiki!
 
+### Tools
 
-1.[Connect to Amazon EC2 file directory using Filezilla and SFTP] (Connect to Amazon EC2 file directory using Filezilla and SFTP)
+1. [Connect to Amazon EC2 file directory using Filezilla and SFTP] (Connect to Amazon EC2 file directory using Filezilla and SFTP)
 
-2.[Connecting to a DB Instance Running the MySQL Database Engine] (Connecting to a DB Instance Running the MySQL Database Engine)
+2. [Connecting to a DB Instance Running the MySQL Database Engine] (Connecting to a DB Instance Running the MySQL Database Engine)
+
+
+
+### Linux
+
+
+
+### MySQL
+1. [Export/Import the database using the command line] (Export/Import the database using the command line)
+
+
+### Certification (to be expert)
