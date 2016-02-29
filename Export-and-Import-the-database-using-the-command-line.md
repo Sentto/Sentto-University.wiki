@@ -15,3 +15,6 @@ Execute the following command to import the backup file. In this example, the ta
 $ mysql -u USERNAME -p -h ENDPOINT -D DATABASENAME < backup.sql
 ```
 Remember to replace the USERNAME placeholder with the your own username, and the ENDPOINT placeholder with the actual endpoint of your database instance, the endpoint can be understood as mysql's host name, and the DATABASENAME placeholder with your actual database name.
+
+
+refer to: (https://wiki.bitnami.com/Amazon_cloud/Migrate_Your_Application_Database_to_Amazon_RDS?highlight=redmine+to+Amazon+RDS)
