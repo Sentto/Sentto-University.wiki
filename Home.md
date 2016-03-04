@@ -20,7 +20,7 @@
 
 ## MySQL
 1. [Export and Import the database using the command line] (Export and Import the database using the command line)
-
+2. [Update user's password](Update user's password)
 
 ## [Certification] (https://aws.amazon.com/certification/?nc1=h_ls) (to be expert)
 1. [AWS Video Training] (https://aws.amazon.com/training/intro_series/): Free introductory labs and videos can help you ramp up.
