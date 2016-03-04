@@ -1,4 +1,4 @@
-Connect to RDS instance (senttodb) using your master user and run the following command:
+Connect to RDS instance using your master user and run the following command:
 
 
 - Run the command below to create an additional user and specify it password:
