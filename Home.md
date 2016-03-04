@@ -13,7 +13,10 @@
 
 
 ## Ruby
+1.
 
+## PHP
+1. [How to enable displaying php error messages on site?] (How to enable displaying php error messages on site?)
 
 ## MySQL
 1. [Export and Import the database using the command line] (Export and Import the database using the command line)
