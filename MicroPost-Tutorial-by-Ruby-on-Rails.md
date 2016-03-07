@@ -28,3 +28,8 @@ $ git commit -am "Add hello"
 $ heroku create
 $ git push heroku master
 ```
+
+Create model
+```
+ $ rails generate scaffold User name:string email:string
+```
