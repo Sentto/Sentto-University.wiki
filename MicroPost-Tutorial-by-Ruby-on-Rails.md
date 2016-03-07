@@ -38,3 +38,14 @@ Create DB based on model
 ```
 bundle exec rake db:migrate
 ```
+
+
+Create Model
+```
+rails generate scaffold Micropost content:text user_id:integer
+```
+
+Update database by model
+```
+$ bundle exec rake db:migrate
+```
