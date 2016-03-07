@@ -33,3 +33,8 @@ Create model
 ```
  $ rails generate scaffold User name:string email:string
 ```
+
+Create DB based on model
+```
+bundle exec rake db:migrate
+```
