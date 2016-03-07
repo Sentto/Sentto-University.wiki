@@ -51,6 +51,6 @@ $ bundle exec rake db:migrate
 ```
 
 
-Open Severs
+Open Server
 
 `$ rails server -b $IP -p $PORT`
