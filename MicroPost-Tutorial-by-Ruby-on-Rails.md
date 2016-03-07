@@ -49,3 +49,7 @@ Update database by model
 ```
 $ bundle exec rake db:migrate
 ```
+
+
+Open Severs
+`$ rails server -b $IP -p $PORT`
