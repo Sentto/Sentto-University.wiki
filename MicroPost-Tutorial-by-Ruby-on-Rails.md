@@ -54,3 +54,8 @@ $ bundle exec rake db:migrate
 Open Server
 
 `$ rails server -b $IP -p $PORT`
+
+Update heroku database
+
+`$ heroku run rake db:migrate`
+
