@@ -13,7 +13,7 @@
 
 
 ## Ruby
-1. [Introduction of Ruby on Rails]
+1. [MicroPost Tutorial by Ruby on Rails](MicroPost Tutorial by Ruby on Rails)
 
 ## PHP
 1. [How to enable displaying php error messages on site?] (How to enable displaying php error messages on site?)
