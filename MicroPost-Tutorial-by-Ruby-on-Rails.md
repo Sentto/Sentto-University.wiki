@@ -14,3 +14,10 @@ $git init
 $git add -A
 $git commit -m "Initialize repository"
 ```
+
+push to Bitbucket
+
+```
+$ git remote add origin git@bitbucket.org:zcwd123456/toy_app.git 
+$ git push -u origin --all #􏱘􏳸􏳹􏳺􏳤􏰭􏰳􏳻
+```
