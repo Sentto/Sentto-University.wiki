@@ -15,7 +15,7 @@ $git add -A
 $git commit -m "Initialize repository"
 ```
 
-push to Bitbucket
+[push to Bitbucket](push to Bitbucket)
 
 ```
 $ git remote add origin git@bitbucket.org:zcwd123456/toy_app.git 
@@ -58,4 +58,5 @@ Open Server
 Update heroku database
 
 `$ heroku run rake db:migrate`
+
 
