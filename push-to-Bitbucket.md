@@ -6,8 +6,11 @@
 
 
 $ rails generate model User name:string email:string
-
 $ rails destroy model User
+
+$ bundle exec rake db:migrate
+$ bundle exec rake db:rollback
+$ bundle exec rake db:migrate VERSION=0
 ```
 
 Get SSH
