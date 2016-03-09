@@ -6,7 +6,7 @@
 
 2. [Connecting to a DB Instance Running the MySQL Database Engine] (Connecting to a DB Instance Running the MySQL Database Engine)
 
-
+3. [RestKit RKObjectMapping.h Not Found] (RestKit RKObjectMapping.h Not Found)
 
 ## Linux
 1. [Create a user account using the command line](Create a user account using the command line)
