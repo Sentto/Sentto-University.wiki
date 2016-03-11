@@ -10,6 +10,7 @@
 
 ## Linux
 1. [Create a user account using the command line](Create a user account using the command line)
+2. [Review a file with Linux command line](Review a file with Linux command line)
 
 
 ## Ruby
