@@ -15,7 +15,8 @@
 1. [MicroPost Tutorial by Ruby on Rails](MicroPost Tutorial by Ruby on Rails)
 
 ## ROS
-1. [How to install ROS Jade on Ubuntu] (http://wiki.ros.org/jade/Installation/Ubuntu)
+1. [How to install Ubuntu on Raspberry Pi 2?] (How to install Ubuntu on Raspberry Pi 2?)
+2. [How to install ROS Jade on Ubuntu?] (http://wiki.ros.org/jade/Installation/Ubuntu)
 
 ## PHP
 1. [How to enable displaying php error messages on site?] (How to enable displaying php error messages on site?)
