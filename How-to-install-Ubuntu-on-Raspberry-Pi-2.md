@@ -73,3 +73,13 @@ When finalised you will see the following message:
 You’re done!! Extract the card and slot it in your Raspberry Pi to give it a spin!
 
 > This section uses content from the eLinux wiki page RPi_Easy_SD_Card_Setup and from the Raspberry Pi Foundation, which is shared under the Creative Commons Attribution-ShareAlike 3.0 Unported license.
+
+## Log in to Ubuntu Core
+Power on your Raspberry Pi 2 and wait 1-2 minutes for the OS to complete its first boot. You can then access your snappy Ubuntu Core system either directly with a keyboard and display connected, or through SSH:
+```
+$ ssh ubuntu@webdm.local
+```
+The default username and password are **ubuntu**.
+It's time to to explore your new system.
+
+NEXT READ: [A snappy tour of Ubuntu Core!](https://developer.ubuntu.com/en/snappy/start/using-snappy/)
