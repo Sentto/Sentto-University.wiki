@@ -59,6 +59,9 @@ sudo dd bs=1m if=~/Downloads/ubuntu-15.04-snappy-armhf-raspi2.img of=/dev/rdisk2
 ```
 You will be prompted to enter your Apple password after this command.
 
+
+> **Tips:** If the above command reports an error (dd: bs: illegal numeric value), please change `bs=1m` to `bs=1M`. If the above command reports an error `dd: /dev/rdisk2: Permission denied`, then that is because the partition table of the SD card is being protected against being overwritten by MacOS. Erase the SD card's partition table using this command: `sudo diskutil partitionDisk /dev/disk2 1 MBR "Free Space" "%noformat%" 100%`
+
 Note that this operation will take between 15 and 30 minutes, during which you will not see any progress! Be patient, get a cup of coffee. You can check the progress by sending a SIGINFO signal pressing Ctrl+T.
 
 When finalised you will see the following message:
