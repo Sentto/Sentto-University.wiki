@@ -68,3 +68,5 @@ When finalised you will see the following message:
 3899999744 bytes transferred in 738.457050 secs (5281282 bytes/sec)
 ```
 You’re done!! Extract the card and slot it in your Raspberry Pi to give it a spin!
+
+> This section uses content from the eLinux wiki page RPi_Easy_SD_Card_Setup and from the Raspberry Pi Foundation, which is shared under the Creative Commons Attribution-ShareAlike 3.0 Unported license.
