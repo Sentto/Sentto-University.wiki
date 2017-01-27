@@ -29,6 +29,10 @@
 2. [Create additional user in MySQL] (Create additional user in MySQL)
 3. [Update user's password](Update user's password)
 
+## EAGLE
+1. [Setting Via covered by Solder resist] (Setting Via covered by Solder resist)
+
 ## [Certification] (https://aws.amazon.com/certification/?nc1=h_ls) (to be expert)
 1. [AWS Video Training] (https://aws.amazon.com/training/intro_series/): Free introductory labs and videos can help you ramp up.
 2. [AWS Self-Paced Labs] (https://aws.amazon.com/training/self-paced-labs/): Practice with a Lab, online labs provide hands-on practice with live AWS services.
+
