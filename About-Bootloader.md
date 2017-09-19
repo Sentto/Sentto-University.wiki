@@ -19,3 +19,8 @@ One of the tricks that must be done when reprogramming the flash memory is reloc
 Programming flash memory is not a simple matter of writing data to the desired addresses. There's a flash programming manual for each member of the STM32 series (for instance, here is the manual for the STM32F10x series). In brief, due to low-level details of how flash memory is implemented, before reprogramming a given block, you'll need to issue an erase command to it. Also, you can't make any reads from flash while it is being programmed, so forget about interrupts, DMA, etc. unless there's just no chance that they'll try to read from flash while it is being written.
 
 [refer to stack exchange](https://electronics.stackexchange.com/questions/116135/possible-to-re-program-microcontroller-over-bluetooth)
+
+Bootloader 可以称作为引导程序。主要用于加载用户所编写的程序到硬件当中。
+通常一块芯片出厂时，会预载引导程序到芯片里，这个引导程序会存储在永久性的存储空间内，供电后会自检并运行。
+以STM32F为例，使用工厂预载的引导程序通常会要求对BOOT pin拉高， 这样就会进入到加载程序的模式中， 之后再通过UART， SPI，I2C 和USB等通讯协议 就可以将用户写的程序导入到芯片中。引导程序都是有协议的，也就是导入程序的步骤，这就需要一个应用程序与引导程序对接，并且这个应用程序应该遵循引导程序的命令协议。 用户可以根据厂家说明自己编写这个应用程序，也可以使用工厂配套开发的程序。 例如：[STM32 Flash Loader demonstrator application](http://www.st.com/en/development-tools/flasher-stm32.html)
+
