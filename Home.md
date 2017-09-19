@@ -2,7 +2,7 @@
 
 ## Tools
 
-1. [Connect to Amazon EC2 file directory using Filezilla and SFTP] (Connect to Amazon EC2 file directory using Filezilla and SFTP)
+1. [[Connect to Amazon EC2 file directory using Filezilla and SFTP|Connect to Amazon EC2 file directory using Filezilla and SFTP]] 
 2. [Connecting to a DB Instance Running the MySQL Database Engine] (Connecting to a DB Instance Running the MySQL Database Engine)
 3. [RestKit RKObjectMapping.h Not Found] (RestKit RKObjectMapping.h Not Found)
 
@@ -38,4 +38,3 @@
 ## [Certification] (https://aws.amazon.com/certification/?nc1=h_ls) (to be expert)
 1. [AWS Video Training] (https://aws.amazon.com/training/intro_series/): Free introductory labs and videos can help you ramp up.
 2. [AWS Self-Paced Labs] (https://aws.amazon.com/training/self-paced-labs/): Practice with a Lab, online labs provide hands-on practice with live AWS services.
-
