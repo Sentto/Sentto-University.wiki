@@ -17,7 +17,7 @@
 ## ROS
 1. [[How to install Ubuntu on Raspberry Pi 2?|How to install Ubuntu on Raspberry Pi 2?]]
 2. [How to install ROS Indigo on Ubuntu?](http://wiki.ros.org/indigo/Installation/Ubuntu) (Recommended for Stability)
-3. [How to install ROS Jade on Ubuntu?] (http://wiki.ros.org/jade/Installation/Ubuntu) (Recommended for Latest Software]
+3. [How to install ROS Jade on Ubuntu?](http://wiki.ros.org/jade/Installation/Ubuntu) (Recommended for Latest Software)
 
 
 ## PHP
